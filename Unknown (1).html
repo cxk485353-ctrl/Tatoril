@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>صفحة القوانين الفخمة</title>
+<link rel="stylesheet" href="style.css" />
+<script src="script.js" defer></script>
+<style>/* Reset بسيط */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* الخطوط والألوان */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: #cce7ff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  direction: rtl;
+  padding: 20px;
+}
+
+/* الحاوية الرئيسية */
+.container {
+  max-width: 900px;
+  width: 100%;
+  background: rgba(10, 30, 60, 0.9);
+  border-radius: 15px;
+  padding: 30px 35px;
+  box-shadow: 0 0 35px #1a4db3;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* صورة جنب المحتوى */
+.side-image {
+  width: 220px;
+  max-width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 0 30px #2a74ffcc;
+  margin-left: 25px;
+  object-fit: cover;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.side-image:hover {
+  transform: scale(1.07);
+}
+
+/* المحتوى */
+.content {
+  flex: 1 1 600px;
+  overflow-y: auto;
+  max-height: 650px;
+  font-size: 15px;
+  line-height: 1.8;
+  white-space: pre-line;
+  user-select: text;
+  padding-right: 18px;
+  color: #d0e8ff;
+}
+
+.content h1 {
+  margin-bottom: 15px;
+  color: #90baff;
+  font-weight: 700;
+  text-shadow: 0 0 10px #5a8ce8;
+}
+
+.content h2 {
+  margin-top: 30px;
+  margin-bottom: 15px;
+  color: #a3c4ff;
+  font-weight: 600;
+  text-shadow: 0 0 8px #6e9ef8;
+}
+
+/* تصميم الرابط */
+.download-link {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 14px 28px;
+  background: linear-gradient(135deg, #2a74ff, #1463d3);
+  border-radius: 12px;
+  color: white;
+  font-weight: 800;
+  font-size: 16px;
+  text-decoration: none;
+  box-shadow: 0 0 15px #2a74ffcc;
+  transition: background 0.4s ease, box-shadow 0.4s ease;
+  user-select: none;
+}
+
+.download-link:hover,
+.download-link:focus {
+  background: linear-gradient(135deg, #1463d3, #2a74ff);
+  box-shadow: 0 0 25px #2a74ffdd;
+  outline: none;
+}
+
+/* Responsive لأجهزة صغيرة */
+@media (max-width: 700px) {
+  .container {
+    flex-direction: column;
+    max-height: none;
+  }
+  .side-image {
+    width: 90%;
+    max-width: 320px;
+    margin: 0 auto 25px auto;
+  }
+  .content {
+    max-height: none;
+    padding-right: 0;
+    padding-left: 0;
+  }
+}</style>
+</head>
+<body>
+
+<main class="container">
+
+  <img src="https://i.postimg.cc/7bc4Gj7H/27352bb1-958e-45f6-8b49-e0fdf58f7130.jpg" alt="صورة فخمة" class="side-image" />
+
+  <section class="content">
+
+    <h1>القوانين والتعليمات</h1>
+
+    <p>
+      ممنوع السب والشتم بجيمع أنواعه ✓<br />
+      ممنوع كتابة اشياء غير مخصصه للروم ✓<br />
+      ممنوع التكلم في المواضيع الخاصه{ الديان _ والسياسه ... ألخ } ✓<br />
+      ممنوع نشر روابط سيرفرات اخرى{ سامب _حسابك الشخصي _  شوب ...ألخ} ✓<br />
+      ممنوع الازعاج بالمنشن ✓<br />
+      احترام جميع الاعضاء سواء في الرومات الكتابية او الصوتي ✓<br />
+      في حال خروجك من السيرفر واعادة الدخول من اجل تجنب رتبة محظور سوف يتم مضاعفة المحظور من يومين الى اربعة ايام ✓<br />
+      يمنع نشر اي شي مخل بالأداب وخادش للحياء وسيتم حظرك نهائيا ✓<br />
+      عند خروجك من السيرفر تفقد جميع رتبك الاولى ويمنع المطالبه بها مرا اخرى ✓<br />
+      يمنع عرض اي شيء للبيع في جميع الرومات الخاصة بلسيرفر ✓<br />
+      ممنوع تنزل صورة اي شخص مهما كان السبب ✓<br />
+      اي حد اداري في سيرفر تاني سيتعرض للباند النهائي <br />
+      اي سب ام بأي سبب من الاسباب  داخل اللعبة او الديسكورد  سيتم تبنيده نهائي
+    </p>
+
+    <h2>المصطلحات المهمة</h2>
+    <p>
+      1 &gt; طلع من السيرفر = نسافر<br />
+      2 &gt; ايديك = الهوية<br />
+      3 &gt; الديسكورد = تطبيق الدولة<br />
+      4 &gt; الرول بلاي = الحياة<br />
+      5 &gt; مايك مزعج  / مايك ميصلحش =  صوتك مزعج / احبالك الصوتية فيها مشكلة<br />
+      6 &gt; أنت ملقلق / عندك لاق = انت مصدع<br />
+      7 &gt; صارلك كراش او فصل النت =  انسحرت<br />
+      8 &gt; الماب مش مرسبن او مشاكل في اللعبة= عندي مشكله بالنظر (دون الخروج عن الرول بلاي)<br />
+      9 &gt; بعدت من جهاز =  اخذيت غفوه<br />
+      10 &gt; تبند / جاه باند=  سافر / مشي المالديف<br />
+      11 &gt; شخص خرج عن الرول بلاي الرد يكون =  منفهمش فيك ولا شن تقول<br />
+      12 &gt; فاتح بث  =  فاتح عيوني
+    </p>
+
+    <a href="https://www.mediafire.com/file/7iu6l8c7ibuen8p/SAMP+BY+ALG_39.apk/fi" class="download-link" target="_blank" rel="noopener noreferrer">رابط اللعبة</a>
+
+  </section>
+ <a href="https://discord.gg/HeM8Fd2u" class="download-link" target="_blank" rel="noopener noreferrer">رابط السرفر</a>
+</main>
+
+<script>function showMessage() {
+    alert('مرحباً! تم تنفيذ الكود بنجاح 🎉');
+    
+    // إضافة تأثير بصري
+    const button = document.querySelector('button');
+    button.style.background = '#4ecdc4';
+    button.textContent = 'تم التنفيذ!';
+    
+    setTimeout(() => {
+        button.style.background = '#ff6b6b';
+        button.textContent = 'اضغط هنا';
+    }, 2000);
+}
+
+// تشغيل عند تحميل الصفحة
+document.addEventListener('DOMContentLoaded', function() {
+    console.log('تم تحميل الموقع بنجاح!');
+});</script>
+</body>
+</html>
